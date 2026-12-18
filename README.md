@@ -14,9 +14,9 @@ Desktop and mobile overview with example forecast data from the browser test fix
 
 **Urban air quality assistant.** The primary persona is a caregiver in a city affected by winter smog. The caregiver needs to decide whether to reschedule an outdoor activity, how to make one room easier to keep clean, and what to change on the next commute. The same workflow supports older adults, commuters, apartment residents, and households with limited budgets.
 
-## Try the deployed app
+## Hosted app behavior
 
-Open [Aura on Vercel](https://aura-air-quality-assistant.vercel.app). Loading the app sends a background health request to wake the Render API while the air-quality interface loads. Location search, routines, and personalized local rule-based advice are available without API keys or an account.
+Loading the app sends a background health request to wake the Render API while the air-quality interface loads. Location search, routines, and personalized local rule-based advice are available without API keys or an account.
 
 ## Run Aura locally
 
